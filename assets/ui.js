@@ -202,7 +202,7 @@ function navLink(p,idx){
   return `<a href="${esc(address(p[0]))}" ${current?'aria-current="page"':''}>${themeKey==='training'?`<i aria-hidden="true">${icons[idx]}</i>`:''}${esc(p[1])}</a>`;
 }
 function shell(){
-  const home=`<a class="back-compare" href="../index.html">‹ 方案对比</a>`;
+  const home=`<a class="back-compare" href="index.html">‹ 星图总览</a>`;
   const nav=theme.pages.map(navLink);
   const idx=theme.pages.findIndex(p=>p[0]===s.view);
   if(themeKey==='training'){
